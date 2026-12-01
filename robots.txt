@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arifkhan15175-ops.github.io/Internet-speed-tester/sitemap.xml
