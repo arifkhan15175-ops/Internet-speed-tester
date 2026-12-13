@@ -1,4 +1,4 @@
-const CACHE_NAME = "sparknoa-shell-v3";
+const CACHE_NAME = "sparknoa-shell-v4";
 const APP_SHELL = ["./", "./index.html", "./city-speed-test.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
